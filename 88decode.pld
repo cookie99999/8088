@@ -1,0 +1,28 @@
+name 88decode;
+device G22V10;
+
+Pin 1 = RD;
+Pin 2 = WR;
+Pin 3 = IOM;
+Pin 4 = A18;
+Pin 5 = A19;
+Pin 6 = A3;
+Pin 7 = A4;
+
+Pin 23 = IORD;
+Pin 22 = IOWR;
+Pin 21 = MEMRD;
+Pin 20 = MEMWR;
+Pin 19 = ROMCS;
+Pin 18 = UARTCS;
+Pin 17 = PITCS;
+Pin 16 = PICCS;
+
+!IORD = IOM & !RD;
+!IOWR = IOM & !WR;
+!MEMRD = !IOM & !RD;
+!MEMWR = !IOM & !WR;
+!ROMCS = A18 & A19 & !IOM;
+!UARTCS = (!A3 & !A4) & IOM;
+!PITCS = (A3 & !A4) & IOM;
+!PICCS = (!A3 & A4) & IOM;
