@@ -1,0 +1,1 @@
+Just putting this here as a backup, probably not going to go much further with this as I'm much more interested in doing a 68k system. It functions and can run ELKS, so that's cool
